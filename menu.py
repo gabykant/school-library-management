@@ -1,0 +1,12 @@
+def show_menu():
+    print("\n")
+    print("--- MENU ---")
+    print("1. Ajouter un nouveau libre")
+    print("2. Afficher tous les livres")
+    print("3. Emprunter un livre")
+    print("4. Retourner un livre")
+    print("5. Enregistrer un étudiant")
+    print("6. Afficher tous les emprunts")
+    print("7. Rechercher un livre par son code (ID)")
+    print("8. Afficher tous les ouvrages d'un auteur")
+    print("0. Quitter le programme")

@@ -1,0 +1,23 @@
+[
+    {
+        "book_id": 2,
+        "student_id": "03S126",
+        "borrow_date": "2026-01-07",
+        "return_date": "2026-01-14",
+        "return_back": true
+    },
+    {
+        "book_id": 1,
+        "student_id": "03S126",
+        "borrow_date": "2026-01-07",
+        "return_date": "2026-01-14",
+        "return_back": false
+    },
+    {
+        "book_id": 2,
+        "student_id": "03S126",
+        "borrow_date": "2026-01-07",
+        "return_date": "2026-01-14",
+        "return_back": false
+    }
+]
