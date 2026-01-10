@@ -110,7 +110,7 @@ The system was modeled using UML diagrams to describe its structure and behavior
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/library-management-system.git
+git clone https://github.com/gabykant/library-management-system.git
 ```
 
 2. Navigate to the project directory:
