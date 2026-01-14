@@ -58,6 +58,9 @@ def main():
             author_name = input("Entrez le nom de l'auteur : ")
             show_books_by_author(bookshop, author_name)
 
+        elif selected == "9":
+            student_id = input("Entrez le matricule de l'étudiant à modifier")
+
         elif selected == "0":
             print("Au revoir !")
             break

@@ -9,4 +9,5 @@ def show_menu():
     print("6. Afficher tous les emprunts")
     print("7. Rechercher un livre par son code (ID)")
     print("8. Afficher tous les ouvrages d'un auteur")
+    print("9. Afficher tous les étudiants")
     print("0. Quitter le programme")

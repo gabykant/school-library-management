@@ -25,7 +25,7 @@ def borrow_book(borrow_records, book_records, student_records, book_id, student_
     # Vérifier si l'étudiant existe
     student = next((s for s in student_records if s["id"] == student_id), None)
     if not student:
-        print("L'étudiant n'existe pas.")
+        print("Étudiant non inscrit dans le système.")
         return
     
     # Vérifier si l'étudiant a déjà emprunté ce livre et ne l'a pas encore retourné
@@ -37,7 +37,7 @@ def borrow_book(borrow_records, book_records, student_records, book_id, student_
     # Vérifier que l'étudiant n'a pas dépassé le nombre maximum d'emprunts autorisés (par exemple, 3 livres)
     student_borrows = [br for br in borrow_records if br["student_id"] == student_id and not br["return_back"]]
     if len(student_borrows) >= 3:
-        print("L'étudiant a atteint le nombre maximum d'emprunts autorisés.")
+        print("Limite de 3 emprunts simultanés atteinte")
         return
     
     # Enregistrer l'emprunt

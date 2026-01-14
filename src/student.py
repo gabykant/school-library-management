@@ -46,3 +46,40 @@ def register_student(student_list):
         "level": level
     })
     print(f"L'étudiant {full_name} avec le matricule {student_id} a été enregistré avec succès.")
+
+def show_students(student_records):
+    """
+    Affiche tous les étudiants enregistrés.
+
+    :param student_records: Fichier qui enregistre les étudiants
+    """
+    for student in student_records:
+        print(f"Matricule: {student['id']} | Nom: {student['full_name']} | Téléphone: {student['phone_number']} | Filière: {student['field_study']} | Spécialité: {student['speciality']} | Niveau: {student['level']}")
+
+def update_student(student_records, student_id):
+    """
+    Met à jour les informations d'un étudiant donné.
+
+    :param student_records: Fichier qui enregistre les étudiants
+    :param student_id: Le matricule de l'étudiant à mettre à jour
+    """
+    for student in student_records:
+        if student["id"] == student_id:
+            print("Laissez vide et appuyez sur Entrée pour conserver la valeur actuelle.")
+            print("Entrez les nouvelles informations de l'étudiant :")
+            new_full_name = input("Nom complet : ")
+            new_phone_number = input("Numéro de téléphone : ")
+            new_field_study = input("Filière : ")
+            new_speciality = input("Spécialité : ")
+            new_level = input("Niveau d'étude : ")
+
+            # Si l'utilisateur laisse un champ vide, on conserve la valeur actuelle. Donc aucun changement n'est effectué pour ce champ.
+            student["full_name"] = new_full_name == "" and student["full_name"] or new_full_name
+            student["phone_number"] = new_phone_number == "" and student["phone_number"] or new_phone_number
+            student["field_study"] = new_field_study == "" and student["field_study"] or new_field_study
+            student["speciality"] = new_speciality == "" and student["speciality"] or new_speciality
+            student["level"] = new_level == "" and student["level"] or new_level
+            print(f"Les informations de l'étudiant {student_id} ont été mises à jour avec succès.")
+            return
+
+    print(f"Aucun étudiant trouvé avec le matricule {student_id}.")
