@@ -1,14 +1,20 @@
 [
     {
-        "id": 1,
-        "title": "The Legend",
-        "author": "Barack Obama",
+        "id": "978-2-7654-1005-4",
+        "title": "The War of GOD",
+        "author": "Antonio Banderas",
+        "year": 1996,
+        "copies": 6,
+        "publisher": "Harmattan",
         "available": false
     },
     {
-        "id": 2,
-        "title": "The independance Day",
-        "author": "Morgan Friedman",
-        "available": false
+        "id": "978-2-7654-1005-3",
+        "title": "The power of action",
+        "author": "John Travolta",
+        "year": 2014,
+        "copies": 2,
+        "publisher": "The Griot",
+        "available": true
     }
 ]

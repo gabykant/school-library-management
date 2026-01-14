@@ -1,23 +1,30 @@
 [
     {
-        "book_id": 2,
+        "book_id": "978-2-7654-1005-4",
         "student_id": "03S126",
-        "borrow_date": "2026-01-07",
-        "return_date": "2026-01-14",
-        "return_back": true
-    },
-    {
-        "book_id": 1,
-        "student_id": "03S126",
-        "borrow_date": "2026-01-07",
-        "return_date": "2026-01-14",
+        "borrow_date": "2026-01-14",
+        "return_date": "2026-01-21",
         "return_back": false
     },
     {
-        "book_id": 2,
+        "book_id": "978-2-7654-1005-4",
         "student_id": "03S126",
-        "borrow_date": "2026-01-07",
-        "return_date": "2026-01-14",
+        "borrow_date": "2026-01-14",
+        "return_date": "2026-01-21",
+        "return_back": false
+    },
+    {
+        "book_id": "978-2-7654-1005-4",
+        "student_id": "03S126",
+        "borrow_date": "2026-01-14",
+        "return_date": "2026-01-21",
+        "return_back": false
+    },
+    {
+        "book_id": "978-2-7654-1005-4",
+        "student_id": "03S126",
+        "borrow_date": "2026-01-14",
+        "return_date": "2026-01-21",
         "return_back": false
     }
 ]

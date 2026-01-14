@@ -38,7 +38,7 @@ def register_student(student_list):
     level = input("Entrez le niveau d'étude de l'étudiant : ")
     
     student_list.append({
-        "id": str.capitalize(student_id),
+        "id": str.upper(student_id),
         "full_name": full_name,
         "phone_number": phone_number,
         "field_study": field_study,
